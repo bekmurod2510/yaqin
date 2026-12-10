@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-lato), ui-sans-serif, system-ui, sans-serif;
+}
+
+@theme {
+  --color-page: #1c1c1c;
+  --color-card: #232323;
+  --color-line: #3a3a3a;
+  --color-brand: #7b3384;
+  --color-brand-soft: #a95cb4;
+  --color-action: #7ed492;
+  --color-action-dark: #3f5e47;
+  --color-coral: #d4605c;
+  --color-muted: #9a9a9a;
+}
+
+body {
+  background: var(--color-page);
+  color: #ffffff;
+}
+
+/* Hide the default triangle on <details> menus. */
+summary::-webkit-details-marker {
+  display: none;
+}
