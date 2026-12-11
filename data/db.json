@@ -1,6 +1,183 @@
 {
-  "users": [],
-  "requests": [],
+  "users": [
+    {
+      "id": "eea7d939",
+      "name": "Bekmurod O'ktamov",
+      "email": "bekmurod2510@gmail.com",
+      "phone": "+998930436574",
+      "passwordHash": "770349dd50b05634afa39c8a4990b79b:5a6a3c04fca8229fe5c744d55debc1bb9579ca4402ee20bda0e5e0d54e34cb2ab575e2db6a4bcaa91ecc4bce98aaa4f33f3ff649d1c0c211b7756f576a55adf1"
+    }
+  ],
+  "items": [
+    {
+      "id": "1",
+      "title": "Canon G7X Mark III kamera",
+      "description": "Sayohat va vlog uchun ixcham kamera. Zaryadlovchi va 64 GB xotira kartasi bilan.",
+      "category": "foto-video",
+      "pricePerDay": 150000,
+      "deposit": 1000000,
+      "district": "Chilonzor",
+      "images": [
+        "/items/sample-camera.svg"
+      ],
+      "ownerId": "sample",
+      "createdAt": "2026-12-08T10:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "title": "4 kishilik palatka",
+      "description": "Chimyon va Chorvoq safarlari uchun suv o‘tkazmaydigan palatka.",
+      "category": "sayohat",
+      "pricePerDay": 80000,
+      "deposit": 300000,
+      "district": "Yunusobod",
+      "images": [
+        "/items/sample-tent.svg"
+      ],
+      "ownerId": "sample",
+      "createdAt": "2026-12-08T09:00:00.000Z"
+    },
+    {
+      "id": "3",
+      "title": "PlayStation 5 va 2 ta joystik",
+      "description": "PS5, ikkita DualSense joystik va bir nechta o‘yin bilan.",
+      "category": "oyin",
+      "pricePerDay": 120000,
+      "deposit": 1500000,
+      "district": "Mirzo Ulug‘bek",
+      "images": [
+        "/items/sample-ps5.svg"
+      ],
+      "ownerId": "sample",
+      "createdAt": "2026-12-07T18:00:00.000Z"
+    },
+    {
+      "id": "4",
+      "title": "Bosch akkumulyatorli drel",
+      "description": "Uy ta’miri uchun drel, ikkita akkumulyator va parmalar to‘plami bilan.",
+      "category": "asboblar",
+      "pricePerDay": 30000,
+      "deposit": 200000,
+      "district": "Chilonzor",
+      "images": [
+        "/items/sample-drill.svg"
+      ],
+      "ownerId": "sample",
+      "createdAt": "2026-12-07T12:00:00.000Z"
+    },
+    {
+      "id": "5",
+      "title": "Epson proyektor",
+      "description": "Taqdimot va kino kechalari uchun proyektor. HDMI kabel bilan.",
+      "category": "tadbir",
+      "pricePerDay": 100000,
+      "deposit": 800000,
+      "district": "Mirobod",
+      "images": [
+        "/items/sample-projector.svg"
+      ],
+      "ownerId": "sample",
+      "createdAt": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": "6",
+      "title": "JBL PartyBox kolonka",
+      "description": "Tadbirlar uchun kuchli kolonka, mikrofon bilan.",
+      "category": "tadbir",
+      "pricePerDay": 90000,
+      "deposit": 700000,
+      "district": "Yakkasaroy",
+      "images": [
+        "/items/sample-speaker.svg"
+      ],
+      "ownerId": "sample",
+      "createdAt": "2026-12-06T11:00:00.000Z"
+    },
+    {
+      "id": "7",
+      "title": "Uyqu qopi (2 dona)",
+      "description": "Tog‘da tunash uchun issiq uyqu qoplari.",
+      "category": "sayohat",
+      "pricePerDay": 40000,
+      "deposit": 150000,
+      "district": "Olmazor",
+      "images": [
+        "/items/sample-sleeping-bags.svg"
+      ],
+      "ownerId": "sample",
+      "createdAt": "2026-12-05T16:00:00.000Z"
+    },
+    {
+      "id": "8",
+      "title": "GoPro Hero 12",
+      "description": "Ekshn-kamera, suv osti g‘ilofi va mahkamlagichlar bilan.",
+      "category": "foto-video",
+      "pricePerDay": 70000,
+      "deposit": 600000,
+      "district": "Shayxontohur",
+      "images": [
+        "/items/sample-gopro.svg"
+      ],
+      "ownerId": "sample",
+      "createdAt": "2026-12-05T10:00:00.000Z"
+    },
+    {
+      "id": "9",
+      "title": "Shtativ va halqa chiroq",
+      "description": "Video suratga olish uchun shtativ va halqa chiroq to‘plami.",
+      "category": "foto-video",
+      "pricePerDay": 35000,
+      "deposit": 150000,
+      "district": "Sergeli",
+      "images": [
+        "/items/sample-ring-light.svg"
+      ],
+      "ownerId": "sample",
+      "createdAt": "2026-12-04T14:00:00.000Z"
+    },
+    {
+      "id": "10",
+      "title": "Tog‘ velosipedi",
+      "description": "21 tezlikli tog‘ velosipedi, dubulg‘a bilan.",
+      "category": "sayohat",
+      "pricePerDay": 60000,
+      "deposit": 500000,
+      "district": "Yashnobod",
+      "images": [
+        "/items/sample-bike.svg"
+      ],
+      "ownerId": "sample",
+      "createdAt": "2026-12-04T09:00:00.000Z"
+    },
+    {
+      "id": "11",
+      "title": "DJI Mini 3 dron",
+      "description": "Havodan suratga olish uchun dron, uchta akkumulyator bilan.",
+      "category": "foto-video",
+      "pricePerDay": 200000,
+      "deposit": 2000000,
+      "district": "Yunusobod",
+      "images": [
+        "/items/sample-drone.svg"
+      ],
+      "ownerId": "sample",
+      "createdAt": "2026-12-03T13:00:00.000Z"
+    },
+    {
+      "id": "12",
+      "title": "Mangal va shampurlar to‘plami",
+      "description": "Dam olish kuni uchun yig‘ma mangal va 10 ta shampur.",
+      "category": "sayohat",
+      "pricePerDay": 25000,
+      "deposit": 100000,
+      "district": "Uchtepa",
+      "images": [
+        "/items/sample-mangal.svg"
+      ],
+      "ownerId": "sample",
+      "createdAt": "2026-12-03T08:00:00.000Z"
+    }
+  ],
   "reviews": [
     {
       "id": "r1",
@@ -39,150 +216,5 @@
       "sample": true
     }
   ],
-  "items": [
-    {
-      "id": "1",
-      "title": "Canon G7X Mark III kamera",
-      "description": "Sayohat va vlog uchun ixcham kamera. Zaryadlovchi va 64 GB xotira kartasi bilan.",
-      "category": "foto-video",
-      "pricePerDay": 150000,
-      "deposit": 1000000,
-      "district": "Chilonzor",
-      "images": ["/items/placeholder.svg"],
-      "ownerId": "sample",
-      "createdAt": "2026-12-08T10:00:00.000Z"
-    },
-    {
-      "id": "2",
-      "title": "4 kishilik palatka",
-      "description": "Chimyon va Chorvoq safarlari uchun suv o‘tkazmaydigan palatka.",
-      "category": "sayohat",
-      "pricePerDay": 80000,
-      "deposit": 300000,
-      "district": "Yunusobod",
-      "images": ["/items/placeholder.svg"],
-      "ownerId": "sample",
-      "createdAt": "2026-12-08T09:00:00.000Z"
-    },
-    {
-      "id": "3",
-      "title": "PlayStation 5 va 2 ta joystik",
-      "description": "PS5, ikkita DualSense joystik va bir nechta o‘yin bilan.",
-      "category": "oyin",
-      "pricePerDay": 120000,
-      "deposit": 1500000,
-      "district": "Mirzo Ulug‘bek",
-      "images": ["/items/placeholder.svg"],
-      "ownerId": "sample",
-      "createdAt": "2026-12-07T18:00:00.000Z"
-    },
-    {
-      "id": "4",
-      "title": "Bosch akkumulyatorli drel",
-      "description": "Uy ta’miri uchun drel, ikkita akkumulyator va parmalar to‘plami bilan.",
-      "category": "asboblar",
-      "pricePerDay": 30000,
-      "deposit": 200000,
-      "district": "Chilonzor",
-      "images": ["/items/placeholder.svg"],
-      "ownerId": "sample",
-      "createdAt": "2026-12-07T12:00:00.000Z"
-    },
-    {
-      "id": "5",
-      "title": "Epson proyektor",
-      "description": "Taqdimot va kino kechalari uchun proyektor. HDMI kabel bilan.",
-      "category": "tadbir",
-      "pricePerDay": 100000,
-      "deposit": 800000,
-      "district": "Mirobod",
-      "images": ["/items/placeholder.svg"],
-      "ownerId": "sample",
-      "createdAt": "2026-12-06T15:00:00.000Z"
-    },
-    {
-      "id": "6",
-      "title": "JBL PartyBox kolonka",
-      "description": "Tadbirlar uchun kuchli kolonka, mikrofon bilan.",
-      "category": "tadbir",
-      "pricePerDay": 90000,
-      "deposit": 700000,
-      "district": "Yakkasaroy",
-      "images": ["/items/placeholder.svg"],
-      "ownerId": "sample",
-      "createdAt": "2026-12-06T11:00:00.000Z"
-    },
-    {
-      "id": "7",
-      "title": "Uyqu qopi (2 dona)",
-      "description": "Tog‘da tunash uchun issiq uyqu qoplari.",
-      "category": "sayohat",
-      "pricePerDay": 40000,
-      "deposit": 150000,
-      "district": "Olmazor",
-      "images": ["/items/placeholder.svg"],
-      "ownerId": "sample",
-      "createdAt": "2026-12-05T16:00:00.000Z"
-    },
-    {
-      "id": "8",
-      "title": "GoPro Hero 12",
-      "description": "Ekshn-kamera, suv osti g‘ilofi va mahkamlagichlar bilan.",
-      "category": "foto-video",
-      "pricePerDay": 70000,
-      "deposit": 600000,
-      "district": "Shayxontohur",
-      "images": ["/items/placeholder.svg"],
-      "ownerId": "sample",
-      "createdAt": "2026-12-05T10:00:00.000Z"
-    },
-    {
-      "id": "9",
-      "title": "Shtativ va halqa chiroq",
-      "description": "Video suratga olish uchun shtativ va halqa chiroq to‘plami.",
-      "category": "foto-video",
-      "pricePerDay": 35000,
-      "deposit": 150000,
-      "district": "Sergeli",
-      "images": ["/items/placeholder.svg"],
-      "ownerId": "sample",
-      "createdAt": "2026-12-04T14:00:00.000Z"
-    },
-    {
-      "id": "10",
-      "title": "Tog‘ velosipedi",
-      "description": "21 tezlikli tog‘ velosipedi, dubulg‘a bilan.",
-      "category": "sayohat",
-      "pricePerDay": 60000,
-      "deposit": 500000,
-      "district": "Yashnobod",
-      "images": ["/items/placeholder.svg"],
-      "ownerId": "sample",
-      "createdAt": "2026-12-04T09:00:00.000Z"
-    },
-    {
-      "id": "11",
-      "title": "DJI Mini 3 dron",
-      "description": "Havodan suratga olish uchun dron, uchta akkumulyator bilan.",
-      "category": "foto-video",
-      "pricePerDay": 200000,
-      "deposit": 2000000,
-      "district": "Yunusobod",
-      "images": ["/items/placeholder.svg"],
-      "ownerId": "sample",
-      "createdAt": "2026-12-03T13:00:00.000Z"
-    },
-    {
-      "id": "12",
-      "title": "Mangal va shampurlar to‘plami",
-      "description": "Dam olish kuni uchun yig‘ma mangal va 10 ta shampur.",
-      "category": "sayohat",
-      "pricePerDay": 25000,
-      "deposit": 100000,
-      "district": "Uchtepa",
-      "images": ["/items/placeholder.svg"],
-      "ownerId": "sample",
-      "createdAt": "2026-12-03T08:00:00.000Z"
-    }
-  ]
+  "requests": []
 }

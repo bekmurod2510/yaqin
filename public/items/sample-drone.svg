@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Dron">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3eaf6"/>
+      <stop offset="1" stop-color="#e2d3ea"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <ellipse cx="200" cy="262" rx="70" ry="9" fill="#000" opacity=".1"/>
+<path d="M182 132L104 92M218 132l78-40M182 178l-78 40M218 178l78 40" stroke="#b9bfce" stroke-width="10" stroke-linecap="round"/>
+  <g fill="#2a2a2e" opacity=".22">
+    <ellipse cx="104" cy="92" rx="46" ry="8"/>
+    <ellipse cx="296" cy="92" rx="46" ry="8"/>
+    <ellipse cx="104" cy="218" rx="46" ry="8"/>
+    <ellipse cx="296" cy="218" rx="46" ry="8"/>
+  </g>
+  <g fill="#2a2a2e">
+    <circle cx="104" cy="92" r="10"/>
+    <circle cx="296" cy="92" r="10"/>
+    <circle cx="104" cy="218" r="10"/>
+    <circle cx="296" cy="218" r="10"/>
+  </g>
+  <rect x="168" y="108" width="64" height="96" rx="24" fill="#f2f3f7" stroke="#c3c8d4" stroke-width="2.5"/>
+  <circle cx="200" cy="116" r="14" fill="#2a2a2e"/>
+  <circle cx="200" cy="116" r="6.5" fill="#3d4a7a"/>
+  <rect x="186" y="150" width="28" height="8" rx="4" fill="#c3c8d4"/>
+  <circle cx="200" cy="184" r="4.5" fill="#7ed492"/>
+</svg>

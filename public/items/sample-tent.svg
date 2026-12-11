@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Palatka">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e9f5ec"/>
+      <stop offset="1" stop-color="#d3e9da"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <ellipse cx="200" cy="250" rx="150" ry="9" fill="#000" opacity=".1"/>
+<circle cx="322" cy="66" r="22" fill="#f4c95d"/>
+  <path d="M70 240l-26 10M330 240l26 10" stroke="#8a8f99" stroke-width="3" stroke-linecap="round"/>
+  <path d="M70 240L200 78l130 162z" fill="#4f9d69"/>
+  <path d="M200 78l130 162h-82z" fill="#3f8457"/>
+  <path d="M200 124l42 116h-84z" fill="#2c5c3d"/>
+  <path d="M200 124v116h-42z" fill="#f3e9c9"/>
+  <path d="M200 78V60" stroke="#8a8f99" stroke-width="4" stroke-linecap="round"/>
+  <path d="M200 60l22 8-22 8z" fill="#d4605c"/>
+</svg>

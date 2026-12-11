@@ -16,7 +16,7 @@ Open http://localhost:3000.
 There is no database. Everything is in two places:
 
 - `data/db.json`: users, items, rental requests and reviews.
-- `public/items/`: item pictures. Each item's `images` list in `db.json` points at files here, for example `"/items/tent.jpg"`.
+- `public/items/`: item pictures. Each item's `images` list in `db.json` points at files here, for example `"/items/tent.jpg"`. The 12 sample items use drawn pictures named `sample-*.svg`; to use a real photo, put it in this folder and change the path in `db.json`. An item with no picture shows `placeholder.svg`.
 
 Other pictures you can add:
 

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="PlayStation 5">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eaeefa"/>
+      <stop offset="1" stop-color="#d6ddf2"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <ellipse cx="215" cy="256" rx="150" ry="9" fill="#000" opacity=".1"/>
+<ellipse cx="112" cy="244" rx="34" ry="7" fill="#2a2a2e"/>
+  <rect x="100" y="70" width="24" height="170" rx="3" fill="#1d1d22"/>
+  <rect x="100" y="70" width="4" height="170" fill="#4a7dff"/>
+  <path d="M84 62q14-8 18 6v168q-4 12-18 4z" fill="#fff" stroke="#c9cedb" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M140 62q-14-8-18 6v168q4 12 18 4z" fill="#fff" stroke="#c9cedb" stroke-width="2.5" stroke-linejoin="round"/>
+  
+  <g transform="translate(176 78) rotate(-8 50 40)">
+    <path d="M0 20Q0 0 22 0H78Q100 0 100 20L108 62Q110 80 94 80Q84 80 78 66L72 52H28L22 66Q16 80 6 80Q-10 80-8 62Z" fill="#fff" stroke="#c9cedb" stroke-width="2.5" stroke-linejoin="round"/>
+    <rect x="36" y="6" width="28" height="17" rx="4" fill="#2a2a2e"/>
+    <path d="M20 15v18M11 24h18" stroke="#b9bfce" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="80" cy="15" r="3.5" fill="#7ed492"/>
+    <circle cx="89" cy="24" r="3.5" fill="#d4605c"/>
+    <circle cx="71" cy="24" r="3.5" fill="#d98bd0"/>
+    <circle cx="80" cy="33" r="3.5" fill="#5b8def"/>
+    <circle cx="36" cy="42" r="8" fill="#2a2a2e"/>
+    <circle cx="64" cy="42" r="8" fill="#2a2a2e"/>
+  </g>
+  
+  <g transform="translate(228 158) rotate(10 50 40)">
+    <path d="M0 20Q0 0 22 0H78Q100 0 100 20L108 62Q110 80 94 80Q84 80 78 66L72 52H28L22 66Q16 80 6 80Q-10 80-8 62Z" fill="#fff" stroke="#c9cedb" stroke-width="2.5" stroke-linejoin="round"/>
+    <rect x="36" y="6" width="28" height="17" rx="4" fill="#2a2a2e"/>
+    <path d="M20 15v18M11 24h18" stroke="#b9bfce" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="80" cy="15" r="3.5" fill="#7ed492"/>
+    <circle cx="89" cy="24" r="3.5" fill="#d4605c"/>
+    <circle cx="71" cy="24" r="3.5" fill="#d98bd0"/>
+    <circle cx="80" cy="33" r="3.5" fill="#5b8def"/>
+    <circle cx="36" cy="42" r="8" fill="#2a2a2e"/>
+    <circle cx="64" cy="42" r="8" fill="#2a2a2e"/>
+  </g>
+</svg>

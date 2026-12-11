@@ -1,8 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Rasm yo'q">
-  <rect width="400" height="300" fill="#ececec"/>
-  <g fill="none" stroke="#b5b5b5" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="130" y="95" width="140" height="110" rx="14"/>
-    <circle cx="170" cy="135" r="12"/>
-    <path d="M138 195l42-40 30 26 22-18 34 32"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Rasm yo‘q">
+  <rect width="400" height="300" fill="#2c2c2c"/>
+  <g fill="none" stroke="#6a6a6a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="140" y="82" width="120" height="94" rx="12"/>
+    <circle cx="174" cy="116" r="10"/>
+    <path d="M147 168l36-34 26 22 19-15 29 27"/>
   </g>
+  <text x="200" y="222" text-anchor="middle" font-family="Lato, Arial, sans-serif" font-size="22" fill="#9a9a9a">Rasm yo‘q</text>
 </svg>
